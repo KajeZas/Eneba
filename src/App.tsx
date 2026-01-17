@@ -1,8 +1,11 @@
+import { Routes, Route } from "react-router-dom";
+import Games from "./views/Games/Games";
+
 function App() {
   return (
-    <div>
-      <h1>Eneba Game Search</h1>
-    </div>
+    <Routes>
+      <Route path="/games" element={<Games />} />
+    </Routes>
   );
 }
 

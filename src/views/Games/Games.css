@@ -1,0 +1,88 @@
+.games-page {
+   background-color: purple;
+    min-height: 100vh;
+    min-width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.navbar{
+    width: 80vw;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.transparent-input {
+    width: 88%;
+    height: 60%;
+    background: transparent;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    color: inherit;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.navbar-search-bar{
+    width: 40vw;
+    height: 5vh;
+    display: flex;
+    align-items: center;
+    border: solid 1px white;
+}
+
+.navbar-settings{
+    border: solid 1px ;
+}
+
+.navbar-buttons{
+    margin-left: auto;
+    display: flex;
+    align-items: end;
+    gap: px;
+
+    background: transparent;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    color: inherit;
+}
+
+.navbar-buttons button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.navbar-buttons button:focus,
+.navbar-buttons button:active {
+  outline: none;
+  box-shadow: none;
+}
+
+.navbar-buttons button:hover {
+    color: orange;
+}
+
+.search-icon{
+    margin-left: 15px;
+}
+
+.main {
+    height: 50vh;
+    width: 80vw;
+
+    border: solid 1px;
+}
+
+.results-found {
+    border: solid 1px;
+}
+.games {
+    
+}
