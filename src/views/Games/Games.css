@@ -9,7 +9,7 @@
 }
 
 .navbar{
-    width: 80vw;
+    width: 70vw;
     height: 10vh;
     display: flex;
     align-items: center;
@@ -75,7 +75,7 @@
 
 .main {
     height: 50vh;
-    width: 80vw;
+    width: 70vw;
 
     border: solid 1px;
 }
@@ -84,5 +84,59 @@
     border: solid 1px;
 }
 .games {
-    
+    display: flex;
+    gap: 20px;
+    width: 70vw;
+    height: 100vh;
+    border: solid 1px green;
+}
+.games-card {
+  border: solid 1px;
+  width: 20vw;
+  height: 70vh;
+  background-color: blue;
+  overflow: hidden;
+}
+
+.games-card-image {
+  height: 55%; /* MUST BE FIXED 70%*/
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.games-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.games-card-platform {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(3px);
+  color: #fff;
+}
+.games-card-platform img {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+.games-card-saved {
+    display: flex;
+    align-items: center;
+    height: 5vh;
+    border: 1px solid;
 }
